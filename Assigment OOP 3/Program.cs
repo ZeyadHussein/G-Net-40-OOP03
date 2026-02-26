@@ -1,4 +1,6 @@
-﻿namespace Assigment_OOP_3
+﻿using System.Net.Sockets;
+
+namespace Assigment_OOP_3
 {
     internal class Program
     {
@@ -61,6 +63,27 @@
             #endregion
 
 
+            #endregion
+
+            #region Part02 : Practical (Extending the Movie Ticket Booking System)
+            /*
+            Part 02 : Practical (Extending the Movie Ticket Booking System)
+            */
+
+            Cinema cinema = new Cinema("VOX Cinema");
+            cinema.OpenCinema();
+
+            Ticket standard = new StandardTicket("Avengers", 150, "A5");
+            Ticket vip = new VIPTicket("Oppenheimer", 300, true);
+            Ticket imax = new IMAXTicket("Avatar 2", 200, true);
+
+            cinema.AddTicket(standard);
+            cinema.AddTicket(vip);
+            cinema.AddTicket(imax);
+
+            cinema.PrintAllTickets();
+
+            cinema.CloseCinema();
             #endregion
         }
     }
